@@ -1,0 +1,17 @@
+com\serverless\app\service\AuthService.class
+com\serverless\app\service\ProductService.class
+com\serverless\app\processor\OrderProcessor.class
+com\serverless\app\entity\User.class
+com\serverless\app\auth\GoogleJwtVerifier.class
+com\serverless\app\service\GitHubAuthService.class
+com\serverless\app\util\JwtUtil.class
+com\serverless\app\auth\CognitoJwtVerifier.class
+com\serverless\app\service\GoogleAuthService.class
+com\serverless\app\util\Utility.class
+com\serverless\app\auth\AuthInfo.class
+com\serverless\app\service\CognitoAuthService.class
+com\serverless\app\entity\Order.class
+com\serverless\app\entity\Product.class
+com\serverless\app\entity\OrderItem.class
+com\serverless\app\handler\LambdaHandler.class
+com\serverless\app\service\OrderService.class
